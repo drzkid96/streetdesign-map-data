@@ -1,0 +1,702 @@
+{
+  "schema": "sds.map-snapshot.v1",
+  "snapshotDate": "2026-12-05",
+  "sourceCommit": "7b680bb098e304ff0e2511553c8ae3b39e8ec2b1",
+  "destinationRepository": "StreetDesignStudio/streetdesign-map-data",
+  "publicBase": "https://streetdesignstudio.github.io/streetdesign-map-data/",
+  "layerCount": 28,
+  "pmtilesCount": 49,
+  "totalBytes": 411111129,
+  "files": [
+    {
+      "path": "data/basemap/2026-11-30/README.md",
+      "bytes": 9678,
+      "sha256": "a141a225994a857b0902b1ecfe0056505ce27db2efd7299e2f6724e115287ce5",
+      "gitBlobSha": "171083617c392e438fb226675b404d5a0f7f58df"
+    },
+    {
+      "path": "data/basemap/2026-11-30/alley_sidewalk_areas.pmtiles",
+      "bytes": 2993599,
+      "sha256": "bb25ba676814c99f46bfbed26470a2f0c1f8c3934ae689123d5eed6e3bab3d65",
+      "gitBlobSha": "92ed3157bedfba8616a29960241a60aaf9684bd3"
+    },
+    {
+      "path": "data/basemap/2026-11-30/back_sidewalk.pmtiles",
+      "bytes": 43279102,
+      "sha256": "aa27ecaa97eef98f24fb5507d246f4e74e87f021eb26baa4e1f1f26807ca08b7",
+      "gitBlobSha": "5923708c31dda609b2def3302c787a3b27c344cc"
+    },
+    {
+      "path": "data/basemap/2026-11-30/block_areas.pmtiles",
+      "bytes": 233816,
+      "sha256": "f15da3fc7a1c351c61e6f6621126a0735fc07927f3d95538f9a22eb0aed1bd70",
+      "gitBlobSha": "c702899774e8d5eea2bb00ced9a0876d118b28c5"
+    },
+    {
+      "path": "data/basemap/2026-11-30/county_street_centerlines_north.pmtiles",
+      "bytes": 62000885,
+      "sha256": "263ac8b8eb33e353460eb39fc3f8b3fc555c57247f3156c64e983aa760654dc2",
+      "gitBlobSha": "f89b2ce772570d86d9311d031904b1d92c2d9628"
+    },
+    {
+      "path": "data/basemap/2026-11-30/county_street_centerlines_south.pmtiles",
+      "bytes": 57380882,
+      "sha256": "f7df04fcf5ef7def60a33e597628c1076c3421ac57302844aeafd6b332b5d5c5",
+      "gitBlobSha": "3bb74ebe0f039300a04f8d35c446480890714ca8"
+    },
+    {
+      "path": "data/basemap/2026-11-30/coverage_main_grid.pmtiles",
+      "bytes": 850175,
+      "sha256": "b92bd236d7a2b565a3216692cb7a42a57f0275753f491a42e68ff80c9339b5a7",
+      "gitBlobSha": "694f1aa64feb1200f7e6466ea3945d04ed87c36a"
+    },
+    {
+      "path": "data/basemap/2026-11-30/culver_freeway_areas.pmtiles",
+      "bytes": 41206,
+      "sha256": "ade4cdd960cbd2adcfecbb3afa168badb07fabaf26f2a34e90a35642b6b83a91",
+      "gitBlobSha": "7e89e7e65c540a441e4de6f62ba89f1a5f2a48d5"
+    },
+    {
+      "path": "data/basemap/2026-11-30/culver_state_park_areas.pmtiles",
+      "bytes": 2611,
+      "sha256": "79ece6893388550f051a4360bc9e3f324b9e2cef32b853a5aa857106d796b540",
+      "gitBlobSha": "aafab64e06128b625a28114c046ea4f5271f8d96"
+    },
+    {
+      "path": "data/basemap/2026-11-30/culver_water_areas.pmtiles",
+      "bytes": 9903,
+      "sha256": "1fd93ffa37db13f60db7974325a1c65422333bbdfa3631914ebcae3ee2cfd5c1",
+      "gitBlobSha": "d5eba902b1bedc12ea89867034064786b8104033"
+    },
+    {
+      "path": "data/basemap/2026-11-30/curb_face.pmtiles",
+      "bytes": 38874781,
+      "sha256": "c5f066d0cfe77734f1d857ac2798bdac5801a1791a5d91df271ba4d57d716c52",
+      "gitBlobSha": "2d8fce7ccda5bee3d0c2eb3076d5b0fb9cfd9ff5"
+    },
+    {
+      "path": "data/basemap/2026-11-30/driveway_sides.pmtiles",
+      "bytes": 37249809,
+      "sha256": "5af891198a430f35edd15786ab9a6b1960b097f73b74a74cee237b59aa7432dd",
+      "gitBlobSha": "b981b2c6296383a61b14622801d3fb371498f494"
+    },
+    {
+      "path": "data/basemap/2026-11-30/driveway_x.pmtiles",
+      "bytes": 38569195,
+      "sha256": "4575d1b9fffc75f276b6bc3bdfd6af300ef418969b0494cfe5d3fa5e6ed3fb21",
+      "gitBlobSha": "d795761f87779836a685a9faafb10e0fa9035937"
+    },
+    {
+      "path": "data/basemap/2026-11-30/manifest.json",
+      "bytes": 61016,
+      "sha256": "6cd1b4eb0b659c826c212c041bfc4121fb64fe1aacddca8cec970898902966df",
+      "gitBlobSha": "46d41a58f1404a5510c748e009ea7434ce3acd01"
+    },
+    {
+      "path": "data/basemap/2026-11-30/noaa_dem_tile_index.pmtiles",
+      "bytes": 2093825,
+      "sha256": "65540fffab45cf4e526c00a3e9a04310ccbb7a1eeffec90433e29068cbe54f41",
+      "gitBlobSha": "5b85af544e1b86381237aa34bae7cf748eb7c198"
+    },
+    {
+      "path": "data/basemap/2026-11-30/noaa_lidar_tile_index.pmtiles",
+      "bytes": 2952073,
+      "sha256": "0a639337e7f1a128c839c799f3cbd85676e6b9ba2100303ae41a645ac5df0aaf",
+      "gitBlobSha": "63df3934e8a34d17dbd1b2d11a4d965cefda0975"
+    },
+    {
+      "path": "data/basemap/2026-11-30/osm_kerbs.pmtiles",
+      "bytes": 808340,
+      "sha256": "aa8714443d1918e4af5cdb7972b801cc0a4ae63849078caaa8756f39a08bc8fc",
+      "gitBlobSha": "464349fac509c8f0d740e762701ed73273801d61"
+    },
+    {
+      "path": "data/basemap/2026-11-30/osm_transport_areas.pmtiles",
+      "bytes": 736530,
+      "sha256": "b9c71d3ef0efa4add72a57ab13907c676b5ff0415e1000cf9eaa46c5571da852",
+      "gitBlobSha": "0bb52a64bf67a3756408ba82ca108be800476472"
+    },
+    {
+      "path": "data/basemap/2026-11-30/pasadena_curb_markings.pmtiles",
+      "bytes": 82552,
+      "sha256": "596883960eaa8aaab0cdb5c484bc91e86b5fbed3e5ea153cfa7696969d7ca9f4",
+      "gitBlobSha": "04c4e5d50925fd13b0006268fa37f7efa4ce72e1"
+    },
+    {
+      "path": "data/basemap/2026-11-30/pavement_areas.pmtiles",
+      "bytes": 2662796,
+      "sha256": "56647272f47828addd990f33b814ac1a05dfc5ddbb828d1ad9ed7da36ab9f5a3",
+      "gitBlobSha": "e4fd91a92e851cb852587dd129e97354edbcf667"
+    },
+    {
+      "path": "data/basemap/2026-11-30/ramp_inventory.pmtiles",
+      "bytes": 4809622,
+      "sha256": "cab53adcd1f5c55679630b830476d49d507a9e10a5965d04ed047f4035b36116",
+      "gitBlobSha": "67563c6b3cf120310efb8bf8e3ce5cea9dee5e45"
+    },
+    {
+      "path": "data/basemap/2026-11-30/sidewalk_compliance_parcels.pmtiles",
+      "bytes": 1401324,
+      "sha256": "942a3bb5d566ccec3da0ffb1e4697df80a65cd022dc4d83e54cd0c44ae21a08b",
+      "gitBlobSha": "fc60f368618e49f34c586e6f98a0ecb490566abc"
+    },
+    {
+      "path": "data/basemap/2026-11-30/sidewalk_inventory_areas.pmtiles",
+      "bytes": 328394,
+      "sha256": "78449875b28dcc579a39a79b2410cd6927cafbc678ef7976e7612c3779e8ec76",
+      "gitBlobSha": "1ee05340babfec7b2854287d0a79388238be1b6c"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/sandiego_city_adt.csv",
+      "bytes": 979814,
+      "sha256": "d33c9857b58c11c0deb38c31382095d67493665dc5596696a5c737d090afb19f",
+      "gitBlobSha": "0e7f4f4e7a4d7c521120314f21ae085bd04ed46e"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/sandiego_city_adt.geojson",
+      "bytes": 1698418,
+      "sha256": "545d021848b1fd13dd66ed40693328ef5a28021f5d8872f4bbe762379cadf2f6",
+      "gitBlobSha": "af43360f836478588b1b4da7629e5480c0eba927"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/sandiego_city_adt.gpkg",
+      "bytes": 1265664,
+      "sha256": "c80eae56ce7bd899d7085d9813b281d3d1cef1eec4acf78c89b17daf293c64ef",
+      "gitBlobSha": "46fe204e7f4f5582b4817bc3d9704b0516db8d65"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/sandiego_city_adt.kmz",
+      "bytes": 178241,
+      "sha256": "10db46efa786d5aaaeba5a80191e40a659b4e0590f0c3e4763dc87b3327bb40a",
+      "gitBlobSha": "34c7a19c8150b7498164773044643ce3dac35938"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/sandiego_city_adt_2229.dxf",
+      "bytes": 855757,
+      "sha256": "f5c06e53e4646fec8edec4081813dd10a9730bea91dae4ca693324d2bad455ce",
+      "gitBlobSha": "822b00dcf21b435757408578ee49e011ddfbf381"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/sandiego_city_adt_shp.zip",
+      "bytes": 180714,
+      "sha256": "e7ff868d2136b231829ea2fdcc36f1962ac0db22e99751bfeb7df727f555247c",
+      "gitBlobSha": "d3b38dd4de63f725747a518fda0edc9cf8bb6849"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_aadt.csv",
+      "bytes": 1770579,
+      "sha256": "a664677f039305764862e395408f828f9a7798238f2d1c6a710fa532f61c0266",
+      "gitBlobSha": "8ccc2feb0e5f02cd78682d65554892ac411a5d6d"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_aadt.geojson",
+      "bytes": 2982051,
+      "sha256": "885c00d51cc193b325b1d7b8afd15870d8e9477be3c67fe7bbd75b442cda8500",
+      "gitBlobSha": "2b797fdd1c9c361536e6bbc24d5788110b10464e"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_aadt.gpkg",
+      "bytes": 2256896,
+      "sha256": "e7c273b0da2f08a302e06522b48f9852752d4747a23d92011f6dc3de9f59e6c8",
+      "gitBlobSha": "b9862ad6b9d76120cf97b86d1b1a156a34cd309d"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_aadt.kmz",
+      "bytes": 157989,
+      "sha256": "1eba97475036224d5b9cf3115c8d6b78927d972cdeb208a0167a38dc3009cf50",
+      "gitBlobSha": "25a623873bf7bd18747a809ca241e7c7ea22a46b"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_aadt_2229.dxf",
+      "bytes": 1498791,
+      "sha256": "c89fc4b09fe2c0800a9de2d6fa9dad858b4470cb81545dbb777cb80aecab6a9e",
+      "gitBlobSha": "37f3dfba09a0fc36704a054323028bf2a2f74abc"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_aadt_shp.zip",
+      "bytes": 191706,
+      "sha256": "a9e74349d5b10936f29d05cf6bb9d392b031c5f693108379acb5682a86bda873",
+      "gitBlobSha": "dff792c1ea0268a049e44d55f3351534e454c78a"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_ramp_adt.csv",
+      "bytes": 1463431,
+      "sha256": "74185507b35ead8fab5f7c100cfdad520d401807350899fff183fb67344459ce",
+      "gitBlobSha": "00e18b59e14600202798c4f5252833406eb36dd1"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_ramp_adt.geojson",
+      "bytes": 2419833,
+      "sha256": "70ff3083a6a722b1da7871889a8db113d87f57bd2fe7c1b9b534798ce401de55",
+      "gitBlobSha": "b6ed70a054e586cadeacdef9fff1c5928691947b"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_ramp_adt.gpkg",
+      "bytes": 1863680,
+      "sha256": "556088476e0eed4df5e1686d1d1d0b4eb1b855855e0fb54bc46570819a983a3b",
+      "gitBlobSha": "9854e12ffe9313db1e9796d48ee89436ff939ce3"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_ramp_adt.kmz",
+      "bytes": 172428,
+      "sha256": "252cc32f79c2a0b040910aab7aa71a393020e21b484a749dd6c5515a354e8db5",
+      "gitBlobSha": "7df4c416ab775bb81a3ae4f880b899dba4086779"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_ramp_adt_2229.dxf",
+      "bytes": 1206502,
+      "sha256": "79a52ce5f236b9f6c202fff33912e6cf9b6168d82a5430a7c49937c9a4395ce2",
+      "gitBlobSha": "e1a9ae0c8f683cc03448bdd1f4e7f3aca9af076b"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_ramp_adt_shp.zip",
+      "bytes": 187648,
+      "sha256": "89b877ba467a5e4643b6723b0879b738a3704007e97693d4abcc10005581d577",
+      "gitBlobSha": "31cea88156701d311638ec5ccf2b39531f9d8af5"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_truck_aadt.csv",
+      "bytes": 787591,
+      "sha256": "728fb3e552d6d99af346f52edb0f4ca621047c026c7814cc34ca663aaf88d0b6",
+      "gitBlobSha": "9676d68d1eccef7c83cba0f2eceb9f4a80f22058"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_truck_aadt.geojson",
+      "bytes": 1376378,
+      "sha256": "b015adf9a88ba3a32d7706e3167053a40a440484859445284b8669b3823c9d34",
+      "gitBlobSha": "ac93f030fd3a31a4c26f39e0e3caba7c5ee95e41"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_truck_aadt.gpkg",
+      "bytes": 1044480,
+      "sha256": "ca13a2bc5e6efe9e2a43d155a7160be8f23fb6e3a85553ffbd1236ae122b7212",
+      "gitBlobSha": "c608872c52a91418c0b589e5e115c1cf92f1381c"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_truck_aadt.kmz",
+      "bytes": 67803,
+      "sha256": "5ea33d1309c0d38df87c99a245d1c0f509e46b8651c9cce82a637ee61437c443",
+      "gitBlobSha": "710532fc14271363fad500a28545e3ae7b725324"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_truck_aadt_2229.dxf",
+      "bytes": 669384,
+      "sha256": "812435a2ba42eb83162e5bf070f058148a917593f7b76a25943c184be2565797",
+      "gitBlobSha": "85edc2bfd20292dd46e39636f79e55540957c9a3"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_caltrans_truck_aadt_shp.zip",
+      "bytes": 78915,
+      "sha256": "2388e1cc52601bc340c24ca0e30b1b39f6bba9276f8dc61fd15955e973882f8c",
+      "gitBlobSha": "3106ed3cd3c10a1ed9105546fc3012dc1b2364db"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_adt.csv",
+      "bytes": 294811,
+      "sha256": "ad189cd35a806eb76c241bc53f8f10368e8ed505cfbe3814757db74529db3eeb",
+      "gitBlobSha": "09124fc13f8b4fd0c8e9bf25a0c0c876ed3447ba"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_adt.geojson",
+      "bytes": 425573,
+      "sha256": "e4d36bcbb7f020e12e479c7775541f7d70c8c892cfb4e598ca247be4ddf78dd2",
+      "gitBlobSha": "682fd648cae022c0b426897ec9f34116cebe38c1"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_adt.gpkg",
+      "bytes": 372736,
+      "sha256": "f6af500d44b1aa9af37ca2c2075d9cda754d0b880f994f36375a943f91c42e11",
+      "gitBlobSha": "c27fb370bf3c2f744db69cf8f70d00c42412723d"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_adt.kmz",
+      "bytes": 48450,
+      "sha256": "977cee15d8ba66c7c77703c96c18cc3c7f505f75acd984e77c8bb6a634b3d4ad",
+      "gitBlobSha": "8a6e1032cea138cb1ae17a05d2f120a71596aee4"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_adt_2229.dxf",
+      "bytes": 294245,
+      "sha256": "2cb8b2c6319b89c46e9c89acf0df9e223d1499b14472a891d50b8cd8caf28878",
+      "gitBlobSha": "58f7b3f37552aae5973232f41f7bcf9afd93ed2a"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_adt_shp.zip",
+      "bytes": 67532,
+      "sha256": "f5236caea737ddd4ee609e19aee7579aac8eae78e46810e9ca8cd914107ea57b",
+      "gitBlobSha": "15fe16a808c71601eda781680dba23f47d0747e1"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_speeds_85th.csv",
+      "bytes": 528724,
+      "sha256": "8fdbea14820fc48cecf3baf7228bbef1ee61416852608a4f24e9a859412fa2d0",
+      "gitBlobSha": "c5fbb531cc833b669608f2c8773bc8b931241d7f"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_speeds_85th.geojson",
+      "bytes": 749317,
+      "sha256": "3a6968478a3c222072bd7df6a74969ad6710037d0b16bd8a95369212b6d5c194",
+      "gitBlobSha": "8529e11480ff14f153a3d50b9e8be07ab88314c4"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_speeds_85th.gpkg",
+      "bytes": 577536,
+      "sha256": "fcddb47c6e2bf30e515b776b6d2904425382a1046ee76485b18b27ab17287113",
+      "gitBlobSha": "6eef9ecf04b9cd8d33c5fbceb6ecfead2d2a452d"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_speeds_85th.kmz",
+      "bytes": 85181,
+      "sha256": "173c1ad3c83cdf33d9d421d703d12ee7252e0982d80ff69a2822a80bf4e2945b",
+      "gitBlobSha": "a1671a887f710c88a338a1d1311c54c854e141e1"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_speeds_85th_2229.dxf",
+      "bytes": 540912,
+      "sha256": "82e2d2af54dd0117637e0a1abaa1b0ed60563c2811efb640f507063da300f21e",
+      "gitBlobSha": "a875556c0fa6bdb483f5aafb2daa1d4672411d6d"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/socal_report_speeds_85th_shp.zip",
+      "bytes": 122337,
+      "sha256": "46e42111698b445242e7be5ea6b31d72c8ddec8dadb723a70e6da4b92ddef2aa",
+      "gitBlobSha": "5b527b0d02567bf107d21050a45c9a8794b5bb5d"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/traffic-datasets-catalog-v1.json",
+      "bytes": 20068,
+      "sha256": "110655b3ccfd8cbfae44e92d6f19bbaf3ee27f34688e4831ccb63c689ff2806a",
+      "gitBlobSha": "faa0cea63a27ee8fb097bc6e13108e466369afbe"
+    },
+    {
+      "path": "data/downloads/socal-traffic-2026-12-05/unmatched_traffic_counts_review.csv",
+      "bytes": 40018,
+      "sha256": "d06a9ff79d738c13eb88625284b1b7f08c5aac13cbb1feb44881f7b653ed02de",
+      "gitBlobSha": "83bfb6d469bcb95ea14a00cc5f9293a794207e1b"
+    },
+    {
+      "path": "data/layers/caltrans_aadt.json",
+      "bytes": 1554,
+      "sha256": "639e974eaa037d85ff33ab7d7d66fa144eba1a6e72623ea0248f7ecc6f0ed644",
+      "gitBlobSha": "7cbbceaec2dc05a94754f3c3f058fda009b23d29"
+    },
+    {
+      "path": "data/layers/caltrans_aadt.pmtiles",
+      "bytes": 1369751,
+      "sha256": "044eccce30519a72e3c35f4e625a596db84dbd1efb1efc70a86973aab19aaf30",
+      "gitBlobSha": "98c82eb03fe73b2dc7b950dc17fcf36f69c70e33"
+    },
+    {
+      "path": "data/layers/county_signals.json",
+      "bytes": 1568,
+      "sha256": "851b6f3821a518b95e00a7b3a040250b8b364f12e2262bd1ceae809203dcfde2",
+      "gitBlobSha": "4f990e47a328477017854d8c261acfb4275af91f"
+    },
+    {
+      "path": "data/layers/county_signals.pmtiles",
+      "bytes": 1854348,
+      "sha256": "b70acf4bb0ad25b7d0d474b59328ec677deeac9df0232b6a6d1197d58e0a9b4f",
+      "gitBlobSha": "6845370f8b78c1a037fb208a92a36101342d83be"
+    },
+    {
+      "path": "data/layers/glendale_adt.json",
+      "bytes": 1623,
+      "sha256": "4c7f41eb6cdb50a2cd6b430ccb216ca0494102be6b01b472371b2c7bc735efe1",
+      "gitBlobSha": "cedbbfd9d53478e11f6f417549d246e226c53854"
+    },
+    {
+      "path": "data/layers/glendale_adt.pmtiles",
+      "bytes": 308443,
+      "sha256": "3f5e71cd84dc9c2377e8cbd1ccda553c164a0bea4cacaa7c8dfe7eb892d352c3",
+      "gitBlobSha": "fcf74851e7a2a795ba4928ee989226a868e79f98"
+    },
+    {
+      "path": "data/layers/index.json",
+      "bytes": 71451,
+      "sha256": "e71dec393319585ce26f2149ea922db265ffd80758fdc259723f869049e9719e",
+      "gitBlobSha": "61119dbdbf4c621fbc44af3d2213de347079741e"
+    },
+    {
+      "path": "data/layers/lacity_adt.json",
+      "bytes": 1552,
+      "sha256": "c6ed383a4acd4305b1e6c3d5494eaa5cdafb0bac0bb2b1a9fecd96f08f07c264",
+      "gitBlobSha": "25a833394486c3d6d0555e79993738ce48d1021e"
+    },
+    {
+      "path": "data/layers/lacity_adt.pmtiles",
+      "bytes": 1257457,
+      "sha256": "dec5067e5fee1744a32aa39cccf9fe6498ea0a3fc55230c03a8b308dcd876bfd",
+      "gitBlobSha": "b2bb975cd08c6f601db031ca13e1058b609b01e1"
+    },
+    {
+      "path": "data/layers/lacity_speeds.json",
+      "bytes": 1523,
+      "sha256": "78e848f3cfbbff3c39a5f7e81d1a60354e8c47a6ba32270ccf8e90596d05a5e6",
+      "gitBlobSha": "1b3990bbe8aee8a2886bebd2f5b9a7ec588c4386"
+    },
+    {
+      "path": "data/layers/lacity_speeds.pmtiles",
+      "bytes": 80571,
+      "sha256": "fb7919779ad2aada700b60b019d92c6e1601bcf75be064a23f9ea3a5a0ab85da",
+      "gitBlobSha": "558c56e326580e8e0902f4fa4e66e507e1e80088"
+    },
+    {
+      "path": "data/layers/lacity_tmc.json",
+      "bytes": 1553,
+      "sha256": "c2c5153c8108d155cdfac1c94fe6b5936b8f97d52d94857edd6e082d714b370c",
+      "gitBlobSha": "edafabc8d8eab43f2669098786944c287153e285"
+    },
+    {
+      "path": "data/layers/lacity_tmc.pmtiles",
+      "bytes": 1000894,
+      "sha256": "91b1798dd1ffe40b58d8a83baa9b91be224cef8731c32d32601bef69d5b93ecf",
+      "gitBlobSha": "4042e8c72cfb42cf11f04e947eb3bb076242d324"
+    },
+    {
+      "path": "data/layers/lacounty_adt.json",
+      "bytes": 4143,
+      "sha256": "99b43f11443219ff01a272f087a7ea2c2e401bb8298d0a2916ef4b3ebd00a808",
+      "gitBlobSha": "656250c6a1bc4adf22f60b95cf183c56e9bdf315"
+    },
+    {
+      "path": "data/layers/lacounty_adt.pmtiles",
+      "bytes": 1055108,
+      "sha256": "b1b1d747b94b3664d2d3ebc608049bd75b4b108bee66e629b3756c7a68961520",
+      "gitBlobSha": "5b3706be42a31a6051b18a2eedbcdd123f151453"
+    },
+    {
+      "path": "data/layers/ladot_meters.json",
+      "bytes": 1578,
+      "sha256": "43e9b5fbceb7db7d6893c1ab529316c3fea14784f6301f321d6ec283e27fe785",
+      "gitBlobSha": "e253e6ebfd107c35433c9ea6a98825a0a45c37b1"
+    },
+    {
+      "path": "data/layers/ladot_meters.pmtiles",
+      "bytes": 2721322,
+      "sha256": "3a707214143a88769550340e2318f7de31bba1a7aa4df4f77760e71b53adc69b",
+      "gitBlobSha": "1a17a2a6b723f7688ac9d58179726f16c59d24d9"
+    },
+    {
+      "path": "data/layers/ladot_signals.json",
+      "bytes": 1449,
+      "sha256": "acba052e060abca41813aba95be54ccb51e32d28b019d32d117f2ce9cb68fcc4",
+      "gitBlobSha": "33a7a58b4dd42bab387194db1a17894cbf554d6b"
+    },
+    {
+      "path": "data/layers/ladot_signals.pmtiles",
+      "bytes": 2552010,
+      "sha256": "0994b89b2f9f4e4acc74b3e8b18421e9d29b60c82dd585d5d4cca288f7bd5221",
+      "gitBlobSha": "5733ff6ef0c2c6567ef3a46dd77cf242f5b411d2"
+    },
+    {
+      "path": "data/layers/ladot_stop_yield.json",
+      "bytes": 1527,
+      "sha256": "73dc4094b0e8adb6046889ce3e13ce9042f961fdea26ad7ddd267af2c07c33ce",
+      "gitBlobSha": "54fc8190a5af52d005323140643910f44f3da28c"
+    },
+    {
+      "path": "data/layers/ladot_stop_yield.pmtiles",
+      "bytes": 9315798,
+      "sha256": "a82604ca9c40b7bcca0c6e94cf9e23858d74917ad4c519f13bfe95a7bfe22fc3",
+      "gitBlobSha": "1799ecf3cac679fdbf06be07f2b2568538ad0d05"
+    },
+    {
+      "path": "data/layers/ladot_walkbike.json",
+      "bytes": 1954,
+      "sha256": "6007c2ba36dfb1bdaf346bf2887a17822484c42cf8e8c64aa0e910baaa09040e",
+      "gitBlobSha": "1ab55f8cb7f3813eee2614f89a08f2cee30eda3f"
+    },
+    {
+      "path": "data/layers/ladot_walkbike.pmtiles",
+      "bytes": 204769,
+      "sha256": "d25c89cb1ad208a96333a4139a2f94693a5cf2cc91d77f6ade1cccb97dc9bb5d",
+      "gitBlobSha": "49f9f318e1effc24a8cbbc4c65e12032ec9f9952"
+    },
+    {
+      "path": "data/layers/osm_control.json",
+      "bytes": 1390,
+      "sha256": "93d22fed65112fc9738e64c2f24bcfdb4bc3f752c930b13e1e3d912deb95fe5c",
+      "gitBlobSha": "05322851c5ff947a898e0a945dc26fce048cbe46"
+    },
+    {
+      "path": "data/layers/osm_control.pmtiles",
+      "bytes": 19652093,
+      "sha256": "e64ebb97982a9d159dd35cfed2f8cfd2be53503f53b7c4a22128acd2dc85bea7",
+      "gitBlobSha": "b8533898f490577f3d40f73045d31673d6b783bd"
+    },
+    {
+      "path": "data/layers/pasadena_meter_districts.json",
+      "bytes": 1609,
+      "sha256": "1b71dcc6ebf5ecc5e331f39374cddf6f5c96759579b40b5315f58c0209a6fd52",
+      "gitBlobSha": "e39cf0d815f9c725fac685119d1328846f3bae08"
+    },
+    {
+      "path": "data/layers/pasadena_meter_districts.pmtiles",
+      "bytes": 30553,
+      "sha256": "a43c15bd47e1db073c6af04834224fe57e3fa87226baa238046e5593181e6c83",
+      "gitBlobSha": "92b619e895266a61ad9c437dc1b97917e6c324c9"
+    },
+    {
+      "path": "data/layers/pasadena_meters.json",
+      "bytes": 1722,
+      "sha256": "908c5dff67241a6b3d8a7b90388ef39497a1dd3403519b43e8189e2b98dec1fb",
+      "gitBlobSha": "60e34be7b0fc91daf5abc82a2b4edc5809026d24"
+    },
+    {
+      "path": "data/layers/pasadena_meters.pmtiles",
+      "bytes": 72928,
+      "sha256": "bd7c0c4a814fcd47e479b900aebf7342d9a91a3d710dcbb2dc7edb09020f9e7b",
+      "gitBlobSha": "2f5bdea870078ecc987d29c351837264f573739e"
+    },
+    {
+      "path": "data/layers/publication.json",
+      "bytes": 15763,
+      "sha256": "a61b81718fb9d8816512740aacef2d12bedff00191d6870fbe60750805b34174",
+      "gitBlobSha": "d5e5434d28c92736701a23a3cb938418880711c9"
+    },
+    {
+      "path": "data/layers/sandiego_city_adt.pmtiles",
+      "bytes": 684696,
+      "sha256": "4f150eb27bb5aa8ff8002ce91bca5f240014ac7ad4da8dc432d576ed43e9a73e",
+      "gitBlobSha": "f50f750914d27c3ac7e7ec5b493006c31abe63b8"
+    },
+    {
+      "path": "data/layers/smgov_meters.json",
+      "bytes": 1993,
+      "sha256": "acf7ebd7b1773c88636e4c8be8eed889dcb5055f854dc9f7ef38f8a4c2b2ce36",
+      "gitBlobSha": "178551b62b3040e28e69d2f8d67994d1cb45d18f"
+    },
+    {
+      "path": "data/layers/smgov_meters.pmtiles",
+      "bytes": 374445,
+      "sha256": "f8b95936e09fb9003e32a53a0ddbfc95a7028ae3b4296a9c4d8ceef5aa0f081b",
+      "gitBlobSha": "e125e567d92c7adfc6e6e303d892b6a65d72e5a2"
+    },
+    {
+      "path": "data/layers/smgov_preferential.json",
+      "bytes": 1633,
+      "sha256": "c17f2860558d4afd666ec237f891f6968e9a75ab41edd69d88e735f0edad0bd1",
+      "gitBlobSha": "1b7b6c520574af4593683c3057b5d79af1362e12"
+    },
+    {
+      "path": "data/layers/smgov_preferential.pmtiles",
+      "bytes": 534639,
+      "sha256": "6b02ecfc5b1ed70403d04003e29d3441ab39929a7ef7a1b9b6f1026d9fb06630",
+      "gitBlobSha": "2d5ff2d947c4a3b01843e995605c5cf280823687"
+    },
+    {
+      "path": "data/layers/socal_caltrans_aadt.pmtiles",
+      "bytes": 2688827,
+      "sha256": "0eb5206929b7fd29d9ccf3c72152e362e9d07fda5afb782d12177fc0f5e65250",
+      "gitBlobSha": "8357e9ab54344fc4b413e892e663e9e0bae64cbb"
+    },
+    {
+      "path": "data/layers/socal_caltrans_ramp_adt.pmtiles",
+      "bytes": 1617418,
+      "sha256": "5a863b6064ef23191e726e4c2189961aaa4161c591e5dd999cc04868df57afd8",
+      "gitBlobSha": "d460b83805b2665491e9e59e744047a1888c1f3b"
+    },
+    {
+      "path": "data/layers/socal_caltrans_truck_aadt.pmtiles",
+      "bytes": 1182873,
+      "sha256": "3066c51039b7863a71a31a77546a8a1a8ffb75a0a77886ee71c6436ed77cda2f",
+      "gitBlobSha": "0f4b5b59910cb598610611ee13eb395b234d0d35"
+    },
+    {
+      "path": "data/layers/socal_report_adt.pmtiles",
+      "bytes": 481912,
+      "sha256": "f047db61d38bcfe2d885c66abd260503c53bf41310ddf97e7121a3e212deacfd",
+      "gitBlobSha": "f1ec787b75767e99e25e9a3d107559503b35d19a"
+    },
+    {
+      "path": "data/layers/socal_report_speeds_85th.pmtiles",
+      "bytes": 688043,
+      "sha256": "f87d9e2bca6a5b0e71492cc5d0faf66ba3dcc1c883d9cc49b2cc587aa0093874",
+      "gitBlobSha": "7403cc50732817ef142c743c0c957aeb66462a20"
+    },
+    {
+      "path": "data/layers/speed_surveys.json",
+      "bytes": 3198,
+      "sha256": "e4352d19b67d46a3614bc4c26891396345198d490dd9be61e8e9385b74a6a6fc",
+      "gitBlobSha": "57f1871ce2caed1fef1d8cdc95e062bd82300584"
+    },
+    {
+      "path": "data/layers/speed_surveys.pmtiles",
+      "bytes": 80131,
+      "sha256": "1e3381d325fbb6434dd402988361a503ab085616386fdc1f76c281da212165d5",
+      "gitBlobSha": "a07acf0ebe15edf658ea5c01fc7fb23b7e4ce7cd"
+    },
+    {
+      "path": "data/layers/sweeping_county.json",
+      "bytes": 1730,
+      "sha256": "f99fa8eb4ad1facada6bcae61f921ffc9aa5dd175e10985d9a30ec386d2974da",
+      "gitBlobSha": "d3123247e5ed5281da63f45f7ae56b97b8a84117"
+    },
+    {
+      "path": "data/layers/sweeping_county.pmtiles",
+      "bytes": 7285613,
+      "sha256": "7ec677e28b464d837da3197b3b7beee8b9e625dc71bd1fc5c83dd8d9d84c8359",
+      "gitBlobSha": "982f05d0de0d262d2a9a56f87210c7e7515fb185"
+    },
+    {
+      "path": "data/layers/sweeping_la.json",
+      "bytes": 1698,
+      "sha256": "b1968c05ef0e9d4b00e53528f23bec9d3a41328bae3f8d1bc5a6e0ecc7ff2184",
+      "gitBlobSha": "c80d2babb34caea8ee40e315541536c86e1d484b"
+    },
+    {
+      "path": "data/layers/sweeping_la.pmtiles",
+      "bytes": 4409986,
+      "sha256": "2372f5a36f4dd11fbf9906878de865b7bef062977ffba73a9256908ab29a1d97",
+      "gitBlobSha": "89bc6f250badf606da032af4ca79bcd037538f0a"
+    },
+    {
+      "path": "data/layers/sweeping_longbeach.json",
+      "bytes": 1445,
+      "sha256": "925e0fefed33d6017d6524a1ec5c6d0643a35fc3ccb917404271d5a9122d7b7a",
+      "gitBlobSha": "de39746fe2b55d752b7a2ceb0703f8f3b56bf6d1"
+    },
+    {
+      "path": "data/layers/sweeping_longbeach.pmtiles",
+      "bytes": 573880,
+      "sha256": "6b551f85a10ae8c8b8dd4341a71bfecd2cb1349643c9927a9604f6e84ea25206",
+      "gitBlobSha": "29e03dc1d03066e92cc7df2a349b0d4624fe8f8a"
+    },
+    {
+      "path": "data/layers/transit_routes.json",
+      "bytes": 10363,
+      "sha256": "7dfb3b213fd617b4db758a4b37ceb32d20bb12c1d442aca65054d803e6a89840",
+      "gitBlobSha": "9abfed0e0dfa2c4b1be84e1000bb23a3e68c93e3"
+    },
+    {
+      "path": "data/layers/transit_routes.pmtiles",
+      "bytes": 12620661,
+      "sha256": "48d0b5c16a3bc72b26baf1756ea939766550aa2cfe935cb334736ca966298d3d",
+      "gitBlobSha": "61f394b5634b2ec89486180b1c1a4e13cc19e305"
+    },
+    {
+      "path": "data/layers/transit_stops.json",
+      "bytes": 10288,
+      "sha256": "14845d58aeff098905ff47619567d1443c0638574cbc64d9f77a26955dfad6fa",
+      "gitBlobSha": "1bee79cf728d44e882799646a3c1e27e4b3f4232"
+    },
+    {
+      "path": "data/layers/transit_stops.pmtiles",
+      "bytes": 9268412,
+      "sha256": "69d6b9a003b2483999f78e15422e8368f5b34aa321d09ba2469ad566ceb268f5",
+      "gitBlobSha": "93fe696663b28149f64eefba7629758522c81750"
+    },
+    {
+      "path": "data/layers.json",
+      "bytes": 43698,
+      "sha256": "778a222b2a28c2dda5572aaef7ab4ec32cd80942679df75511915ab4480ee016",
+      "gitBlobSha": "f407b1a8616c378f1a9b3427b2acf48cde437784"
+    },
+    {
+      "path": "data/sources/speed_surveys.json",
+      "bytes": 1296,
+      "sha256": "f31fa17190ddd761f4df8e8873a3368205f5bdbfe7ea33bdf5c7801aba6fca39",
+      "gitBlobSha": "e6cdd00ca728d5815872d2089d24556339aa84ea"
+    }
+  ]
+}
