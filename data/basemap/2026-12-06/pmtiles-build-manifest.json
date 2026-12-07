@@ -6,8 +6,8 @@
     "back_sidewalk_polylines": 918219,
     "driveways_90deg_lines": 1091902,
     "driveways_90deg_openings": 545951,
-    "curb_ramps_lines": 240558,
-    "curb_ramps_standardized": 80186,
+    "curb_ramps_lines": 320740,
+    "curb_ramps_standardized": 80185,
     "pavement_markings": {
       "crosswalk": 22361,
       "limit_line": 34075,
@@ -48,9 +48,9 @@
     "curb_ramps": {
       "file": "curb_ramps_standardized.pmtiles",
       "layer": "curb_ramps",
-      "bytes": 5567241,
-      "sha256": "76fbfae5d3e7cc92e6acc4275b23426617311b982964c0cddfd28c12dfcd7acf",
-      "gitBlobSha": "a54cff094f4b14c4bbdbbf85b7d34fd0a1d720e9",
+      "bytes": 7505638,
+      "sha256": "0979d8d17d707eba6fd4e6d9f2525b396abb0bf03ae5c763f95aa4843d8b901f",
+      "gitBlobSha": "3dd93dfd9cc120d8051f12f0d7bdd437755aefa3",
       "minzoom": 14,
       "maxzoom": 16
     },
