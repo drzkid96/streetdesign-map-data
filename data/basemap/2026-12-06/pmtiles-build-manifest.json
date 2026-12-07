@@ -4,15 +4,18 @@
   "cells_processed": 261,
   "feature_counts": {
     "back_sidewalk_polylines": 970272,
-    "driveways_90deg_lines": 1014238,
-    "driveways_90deg_openings": 507119,
-    "curb_ramps_lines": 371632,
-    "curb_ramps_standardized": 92908,
+    "driveways_90deg_lines": 1041552,
+    "driveways_90deg_openings": 520776,
+    "curb_ramps_lines": 374428,
+    "curb_ramps_standardized": 93607,
     "pavement_markings": {
-      "crosswalk": 22361,
-      "limit_line": 34075,
-      "double_yellow": 27410,
-      "lane_line": 21065
+      "crosswalk": 20075,
+      "limit_line": 34346,
+      "double_yellow": 90549,
+      "lane_line": 25521,
+      "median_curb": 622,
+      "bus_lane": 679,
+      "bikeway": 11448
     },
     "physical_assets": {
       "streetlight": 225271,
@@ -39,27 +42,27 @@
     "driveways_90deg": {
       "file": "driveways_90deg.pmtiles",
       "layer": "driveways_90deg",
-      "bytes": 23390616,
-      "sha256": "f23a823121916364070f4a08df57e54028cf93bc98871ec61445b81281d06185",
-      "gitBlobSha": "1dd93065ccc72eccbe7c99c1b14abdf548e8d0fa",
+      "bytes": 38102819,
+      "sha256": "bf1b8f7e210a07ba5628be309af7451da50e3f624d9cefad98065b981a1eb513",
+      "gitBlobSha": "e34ae9afb60f41d82d04ed6304f246681dee8290",
       "minzoom": 15,
       "maxzoom": 16
     },
     "curb_ramps": {
       "file": "curb_ramps_standardized.pmtiles",
       "layer": "curb_ramps",
-      "bytes": 12535423,
-      "sha256": "5723181c211a242310f6e1cd0cec888aac26d388bbeeaa4b605cf011e1a0a6f5",
-      "gitBlobSha": "e29efeb14b46caf7394c330e7549da1a8d23b5fa",
+      "bytes": 7771785,
+      "sha256": "f3b9b32de438851649f06734a45f45d781950c3a9363014e1148289047338b4f",
+      "gitBlobSha": "fe370f3743aa9b66cca974d99092a798b50b309b",
       "minzoom": 14,
       "maxzoom": 16
     },
     "pavement_markings": {
       "file": "pavement_markings.pmtiles",
       "layer": "pavement_markings",
-      "bytes": 25044853,
-      "sha256": "409cbe9534b0befd12689e55ec604e0087e8257adb20471637051c881955a6d4",
-      "gitBlobSha": "08d4ecfb0d45b0de710fe7ed19e9ca456eee1598",
+      "bytes": 35255136,
+      "sha256": "855d99281512c3cf5fc92b5353556c09118c386c9943a64631f2c97d5f3076dc",
+      "gitBlobSha": "e5008f1a2f411cf6c2c6a82223c59a88174e1cde",
       "minzoom": 14,
       "maxzoom": 16
     },
