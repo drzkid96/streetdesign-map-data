@@ -1,0 +1,66 @@
+{
+  "obs_markings": 53536,
+  "pattern_stamped": 19844,
+  "estimated_stops_moved_to_inferred": 9856,
+  "pm_point_dedup": 0,
+  "pavement_markings_pmtiles": {
+    "file": "pavement_markings.pmtiles",
+    "layer": "pavement_markings",
+    "bytes": 9902565,
+    "sha256": "e69d2e29b7465b77bd7b9e2125957f891403449ff2b2029464869cb7267d29f8",
+    "gitBlobSha": "e8eea9071cb72dbb4c955078713e3b89d18a5ad0",
+    "minzoom": 14,
+    "maxzoom": 16
+  },
+  "pavement_markings_inferred_pmtiles": {
+    "file": "pavement_markings_inferred.pmtiles",
+    "layer": "pavement_markings_inferred",
+    "bytes": 8335669,
+    "sha256": "7850ba32e09253214f93ee0b272b9d5672e068a6f17905616d25dfee83a1c973",
+    "gitBlobSha": "3307e9869fe362fda82fa6f071a5a161002e887d",
+    "minzoom": 14,
+    "maxzoom": 16
+  },
+  "intersection_qa_pmtiles": {
+    "file": "intersection_qa.pmtiles",
+    "layer": "intersection_qa",
+    "bytes": 6568616,
+    "sha256": "2c0a414aac12f040521908f4ea2b347dc2a7bfdf4ee72583a1a3235abf3a9d88",
+    "gitBlobSha": "92dd6918d31b4a46b6e3d1166de6bcc0c9b8ecb2",
+    "minzoom": 12,
+    "maxzoom": 16
+  },
+  "remaining_g7": {
+    "curb_ramps_standardized.pmtiles": {
+      "features": 103992,
+      "pt_dedup": 0,
+      "bytes": 22945000
+    },
+    "cad_annotations_la.pmtiles": {
+      "features": 190926,
+      "pt_dedup": 4,
+      "bytes": 10260688
+    },
+    "parking_restrictions_la.pmtiles": {
+      "features": 45100,
+      "pt_dedup": 0,
+      "bytes": 2792891
+    },
+    "street_trees_la.pmtiles": {
+      "features": 638372,
+      "pt_dedup": 0,
+      "bytes": 25345262
+    },
+    "red_curbs_inferred_la.pmtiles": {
+      "features": 61845,
+      "pt_dedup": 0,
+      "bytes": 4081149
+    },
+    "sign_posts_unread.pmtiles": {
+      "features": 159044,
+      "pt_dedup": 0,
+      "bytes": 7519485
+    }
+  },
+  "elapsed_s": 213.4
+}

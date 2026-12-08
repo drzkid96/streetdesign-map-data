@@ -1,0 +1,70 @@
+{
+  "intersections_total": 43488,
+  "intersections_signalised": 5691,
+  "intersections_clean": 29171,
+  "intersections_clean_pct": 67.08,
+  "qa_flag_counts": {
+    "M8a": 9674,
+    "M8f": 4186,
+    "M8b": 3428,
+    "no_ramp_at_landing": 4461,
+    "ramp_without_crossing": 2497,
+    "M8c": 3327
+  },
+  "dycl_final": 7837,
+  "lane_lines_final": 1118,
+  "stop_bars_final": 13971,
+  "crosswalks_final": 20075,
+  "bus_lane_routes_separated": 678,
+  "bikeway_routes_separated": 11497,
+  "block_refs": {
+    "legends_emitted_block_ref": 8880,
+    "legend_dropped_dup": 242
+  },
+  "pavement_markings_pmtiles": {
+    "file": "pavement_markings.pmtiles",
+    "layer": "pavement_markings",
+    "bytes": 10990262,
+    "sha256": "e3ad98d265f99f16af4d2fb480b46f4f2d3ba3033cb54280d4486aa6bbb26aa9",
+    "gitBlobSha": "6ab51a296f6c2cb562c589efd8941e789df449c4",
+    "minzoom": 14,
+    "maxzoom": 16
+  },
+  "pavement_markings_inferred_pmtiles": {
+    "file": "pavement_markings_inferred.pmtiles",
+    "layer": "pavement_markings_inferred",
+    "bytes": 7259767,
+    "sha256": "ecd78c2a159e9a6b586862535d26249fc13672a201065491e55bd81b0b4568bf",
+    "gitBlobSha": "571ed8e232855e8965c7ae4febf8b1a04993b158",
+    "minzoom": 14,
+    "maxzoom": 16
+  },
+  "intersection_qa_pmtiles": {
+    "file": "intersection_qa.pmtiles",
+    "layer": "intersection_qa",
+    "bytes": 6480973,
+    "sha256": "da0f361bdae73c9de80574d5beb08e389cb8de28ae4e286c9a278be532c9078b",
+    "gitBlobSha": "231f1cf7c32afe95a0b8f77f4768692f83a463ac",
+    "minzoom": 12,
+    "maxzoom": 16
+  },
+  "bus_lane_routes_pmtiles": {
+    "file": "bus_lane_routes.pmtiles",
+    "layer": "bus_lane_routes",
+    "bytes": 155336,
+    "sha256": "ab2aa88066aa25ae068062099fb47168879fe32679e25f1c6d10d7a7f7acd77f",
+    "gitBlobSha": "7963ffe56c1c471f923e005443b217264103d42f",
+    "minzoom": 12,
+    "maxzoom": 16
+  },
+  "bikeway_routes_pmtiles": {
+    "file": "bikeway_routes.pmtiles",
+    "layer": "bikeway_routes",
+    "bytes": 1947104,
+    "sha256": "7350b86c64623f44cd351e8241b772b3d70c387b84ece7c27f41f85407df4433",
+    "gitBlobSha": "faa2b9579f27020d1ffed1f151acf5441a47a1ab",
+    "minzoom": 12,
+    "maxzoom": 16
+  },
+  "elapsed_s": 351.4
+}

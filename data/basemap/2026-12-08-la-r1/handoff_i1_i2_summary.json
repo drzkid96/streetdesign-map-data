@@ -1,0 +1,21 @@
+{
+  "assets_kept": 857502,
+  "merged_within_3ft": 0,
+  "records_with_src_also": 666566,
+  "signs_with_compass_facing": 100364,
+  "signs_missing_facing": 0,
+  "sign_side_counts": {
+    "right": 98867,
+    "median": 1497
+  },
+  "pmtiles": {
+    "file": "citywide_physical_assets.pmtiles",
+    "layer": "physical_assets",
+    "bytes": 38913331,
+    "sha256": "2e645b930605f46c42fdb90ef2f6b583b043cb62c29ae8ede943f68265f78f5c",
+    "gitBlobSha": "5fe2d4c0e80618e3935914564203fc7ac672815f",
+    "minzoom": 14,
+    "maxzoom": 16
+  },
+  "elapsed_s": 191.1
+}

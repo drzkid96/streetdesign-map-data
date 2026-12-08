@@ -1,0 +1,51 @@
+{
+  "features": 280685,
+  "kinds": {
+    "red_curb_hydrant": 48444,
+    "red_curb_cited": 223308,
+    "red_curb_bus": 8933
+  },
+  "bus_added": 7613,
+  "pmtiles": {
+    "file": "red_curbs_la.pmtiles",
+    "layer": "red_curb",
+    "bytes": 11913791,
+    "sha256": "0783881f9d7a4554b868c5e0c65c6db13a33058e7acd22fd09a0a6f4eff90028",
+    "gitBlobSha": "7eac5340c2e98747ce90c55905d56adf905c6098",
+    "minzoom": 15,
+    "maxzoom": 16
+  },
+  "g1_diff": {
+    "tiles_sampled": 70,
+    "all_kinds_pass": true,
+    "per_kind": {
+      "red_curb_bus": {
+        "old_count": 15,
+        "new_count": 136,
+        "count_delta_pct": 806.67,
+        "old_length_ft": 888.8,
+        "new_length_ft": 8339.6,
+        "length_delta_pct": 838.3,
+        "pass_no_drop_gt_2pct": true
+      },
+      "red_curb_cited": {
+        "old_count": 3086,
+        "new_count": 3365,
+        "count_delta_pct": 9.04,
+        "old_length_ft": 142187.0,
+        "new_length_ft": 150836.3,
+        "length_delta_pct": 6.08,
+        "pass_no_drop_gt_2pct": true
+      },
+      "red_curb_hydrant": {
+        "old_count": 795,
+        "new_count": 843,
+        "count_delta_pct": 6.04,
+        "old_length_ft": 23209.9,
+        "new_length_ft": 23897.7,
+        "length_delta_pct": 2.96,
+        "pass_no_drop_gt_2pct": true
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "g7_missing_total": 0,
+  "g7_by_layer": {
+    "curb_face.pmtiles": {
+      "features": 298272,
+      "missing_g7": 0,
+      "basis": {
+        "aerial": 298272
+      }
+    },
+    "curb_returns_arcs.pmtiles": {
+      "features": 126175,
+      "missing_g7": 0,
+      "basis": {
+        "aerial": 126175
+      }
+    },
+    "back_sidewalk_normalized.pmtiles": {
+      "features": 965461,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 965207,
+        "aerial": 254
+      }
+    },
+    "curb_ramps_standardized.pmtiles": {
+      "features": 103992,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 60350,
+        "street_view": 43590,
+        "aerial": 52
+      }
+    },
+    "driveways_90deg.pmtiles": {
+      "features": 804465,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 804389,
+        "aerial": 76
+      }
+    },
+    "pavement_markings.pmtiles": {
+      "features": 53536,
+      "missing_g7": 0,
+      "basis": {
+        "aerial": 27097,
+        "agency_record": 26439
+      }
+    },
+    "pavement_markings_inferred.pmtiles": {
+      "features": 71837,
+      "missing_g7": 0,
+      "basis": {
+        "estimated": 71837
+      }
+    },
+    "cad_annotations_la.pmtiles": {
+      "features": 190926,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 190926
+      }
+    },
+    "intersection_qa.pmtiles": {
+      "features": 43488,
+      "missing_g7": 0,
+      "basis": {
+        "aerial": 43488
+      }
+    },
+    "bus_lane_routes.pmtiles": {
+      "features": 678,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 678
+      }
+    },
+    "bikeway_routes.pmtiles": {
+      "features": 11497,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 11497
+      }
+    },
+    "red_curbs_la.pmtiles": {
+      "features": 280685,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 280685
+      }
+    },
+    "red_curbs_inferred_la.pmtiles": {
+      "features": 61845,
+      "missing_g7": 0,
+      "basis": {
+        "estimated": 61845
+      }
+    },
+    "citywide_physical_assets.pmtiles": {
+      "features": 857502,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 665122,
+        "aerial": 774,
+        "street_view": 190936,
+        "estimated": 670
+      }
+    },
+    "sign_posts_unread.pmtiles": {
+      "features": 159044,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 4151,
+        "aerial": 186,
+        "street_view": 154707
+      }
+    },
+    "parking_restrictions_la.pmtiles": {
+      "features": 45100,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 45049,
+        "aerial": 51
+      }
+    },
+    "street_trees_la.pmtiles": {
+      "features": 638372,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 638199,
+        "aerial": 173
+      }
+    },
+    "parcels_la.pmtiles": {
+      "features": 822770,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 822770
+      }
+    },
+    "parcel_labels_la.pmtiles": {
+      "features": 661538,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 661538
+      }
+    },
+    "street_name_labels.pmtiles": {
+      "features": 81532,
+      "missing_g7": 0,
+      "basis": {
+        "agency_record": 81532
+      }
+    }
+  },
+  "i1_signs_total": 100364,
+  "i1_signs_missing_facing": 0,
+  "i1_signs_uncoded_m10a": 0,
+  "i1_signs_median_marked": 1497,
+  "i1_right_side_sampled": 19773,
+  "i1_right_side_agree_pct": 100.0,
+  "h1_longitudinal_total": 19844,
+  "h1_longitudinal_with_pattern": 19844,
+  "h2_obs_stop_bars_in_pavement_markings": 4115,
+  "h2_est_stop_bars_in_pavement_markings": 0,
+  "h5_intersection_qa_total": 43488,
+  "h5_legends_read_false": 43488,
+  "h8_red_curb_total": 280685,
+  "h8_red_curb_claimed_aerial": 0,
+  "total_pmtiles_mib": 379.31
+}

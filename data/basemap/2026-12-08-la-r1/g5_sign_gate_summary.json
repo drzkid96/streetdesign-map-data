@@ -1,0 +1,23 @@
+{
+  "assets_published": 857502,
+  "signs_coded": 100364,
+  "signs_unread_moved": 159044,
+  "pmtiles": {
+    "file": "citywide_physical_assets.pmtiles",
+    "layer": "physical_assets",
+    "bytes": 38516025,
+    "sha256": "8cf0dfae84f10f1bf3d1dc4b395e8c0bb39815acca51805fa0a621166f85782e",
+    "gitBlobSha": "12a756ebd58ab98903c9c0de216ef752af0f9b6a",
+    "minzoom": 14,
+    "maxzoom": 16
+  },
+  "unread_pmtiles": {
+    "file": "sign_posts_unread.pmtiles",
+    "layer": "sign_posts_unread",
+    "bytes": 5785234,
+    "sha256": "1389d1dcc1d0369bf744409e80d5bd6f28019b4e18ec33c1319cbda0e6c669d4",
+    "gitBlobSha": "26c999ea210bb52faf202bff799a98be6b44d9e5",
+    "minzoom": 15,
+    "maxzoom": 16
+  }
+}

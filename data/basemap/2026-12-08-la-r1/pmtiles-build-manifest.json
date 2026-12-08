@@ -1,0 +1,767 @@
+{
+  "release_id": "2026-12-08-la-r1",
+  "generated_utc": "2026-12-08T02:01:47Z",
+  "jurisdiction": "la_city",
+  "base_url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1",
+  "total_layers": 20,
+  "total_bytes": 397732675,
+  "total_mib": 379.31,
+  "layers": [
+    {
+      "file": "curb_face.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/curb_face.pmtiles",
+      "source_layer": "curb_face",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 298272,
+      "bytes": 58810320,
+      "sha256": "48e43a5d64fab6bdc5dea5cb35d85d40cb471e5fcc5f30cb8179d2355f7149eb",
+      "kinds": {
+        "line": 172097,
+        "arc": 126175
+      },
+      "basis_breakdown": {
+        "aerial": 298272
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "bulge",
+        "center_lat",
+        "center_lon",
+        "debug",
+        "feature_class",
+        "grade",
+        "img_date",
+        "jurisdiction",
+        "n_arcs",
+        "non_tangent",
+        "pc_lat",
+        "pc_lon",
+        "primitive",
+        "pt_lat",
+        "pt_lon",
+        "radius_ft",
+        "ref_offset_ft",
+        "ref_source",
+        "rms_ft",
+        "src",
+        "standard_plan_label",
+        "tangent_in",
+        "tangent_out",
+        "verification"
+      ]
+    },
+    {
+      "file": "curb_returns_arcs.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/curb_returns_arcs.pmtiles",
+      "source_layer": "curb_returns_arcs",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 126175,
+      "bytes": 39373817,
+      "sha256": "5865f7efc94e16845aba22c085543301d60eba6ce02f76c6b01c15b1e0f4f7d4",
+      "kinds": {
+        "arc": 126175
+      },
+      "basis_breakdown": {
+        "aerial": 126175
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "bulge",
+        "center_lat",
+        "center_lon",
+        "debug",
+        "feature_class",
+        "grade",
+        "img_date",
+        "jurisdiction",
+        "n_arcs",
+        "non_tangent",
+        "pc_lat",
+        "pc_lon",
+        "primitive",
+        "pt_lat",
+        "pt_lon",
+        "radius_ft",
+        "ref_offset_ft",
+        "ref_source",
+        "rms_ft",
+        "src",
+        "standard_plan_label",
+        "tangent_in",
+        "tangent_out",
+        "verification"
+      ]
+    },
+    {
+      "file": "back_sidewalk_normalized.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/back_sidewalk_normalized.pmtiles",
+      "source_layer": "back_sidewalk",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 965461,
+      "bytes": 18153581,
+      "sha256": "2cf83eb85e8c50cf9503ae7fedb6441541806a0bc84cdc9e377a84fa6f782abf",
+      "kinds": {
+        "feature": 965461
+      },
+      "basis_breakdown": {
+        "agency_record": 965207,
+        "aerial": 254
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "l",
+        "src",
+        "verification"
+      ]
+    },
+    {
+      "file": "curb_ramps_standardized.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/curb_ramps_standardized.pmtiles",
+      "source_layer": "curb_ramps",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 103992,
+      "bytes": 22945000,
+      "sha256": "169c1713d51290a120bc90ae329f2ac47b3f99f144068040f5e2335cb1288a2c",
+      "kinds": {
+        "feature": 103992
+      },
+      "basis_breakdown": {
+        "agency_record": 60350,
+        "street_view": 43590,
+        "aerial": 52
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "d",
+        "debug",
+        "fam",
+        "feature_class",
+        "grade",
+        "img_date",
+        "jurisdiction",
+        "left_wing_ft",
+        "observed_depth_ft",
+        "observed_ramp_type",
+        "observed_throat_ft",
+        "observed_width_ft",
+        "orientation_deg",
+        "pind",
+        "ref_source",
+        "right_wing_ft",
+        "src",
+        "standard_plan_label",
+        "verification",
+        "w",
+        "wing_asymmetry_ft"
+      ]
+    },
+    {
+      "file": "driveways_90deg.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/driveways_90deg.pmtiles",
+      "source_layer": "driveways_90deg",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 804465,
+      "bytes": 34384992,
+      "sha256": "9f6ecb9e3655205f4c3a7ce0a23023881f9cf8b10483ce4aa2a3f5b847b5362c",
+      "kinds": {
+        "side": 402233,
+        "x": 402232
+      },
+      "basis_breakdown": {
+        "agency_record": 804389,
+        "aerial": 76
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "d",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "part",
+        "ref_source",
+        "src",
+        "verification",
+        "w"
+      ]
+    },
+    {
+      "file": "pavement_markings.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/pavement_markings.pmtiles",
+      "source_layer": "pavement_markings",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "features": 53536,
+      "bytes": 9902565,
+      "sha256": "e69d2e29b7465b77bd7b9e2125957f891403449ff2b2029464869cb7267d29f8",
+      "kinds": {
+        "crosswalk": 14083,
+        "bikeway": 9807,
+        "pavement_legend": 8880,
+        "double_yellow": 7837,
+        "crosswalk_std": 5747,
+        "limit_line": 4115,
+        "lane_line": 1118,
+        "median_curb": 622,
+        "bus_lane": 548,
+        "twltl": 534,
+        "crosswalk_dec": 236,
+        "crosswalk_scramble": 9
+      },
+      "basis_breakdown": {
+        "aerial": 27097,
+        "agency_record": 26439
+      },
+      "attributes": [
+        "aerial_hits",
+        "aerial_shift_ft",
+        "aerial_snap_ft",
+        "asset",
+        "bar_w",
+        "base",
+        "basis",
+        "bike_class",
+        "block",
+        "color",
+        "debug",
+        "hours",
+        "img_date",
+        "int_id",
+        "jurisdiction",
+        "kind",
+        "label",
+        "leg_id",
+        "line_w",
+        "pattern",
+        "ref_source",
+        "rot",
+        "scale",
+        "src",
+        "street",
+        "style",
+        "subtype",
+        "twltl_width_ft",
+        "verification",
+        "w",
+        "width",
+        "width_in",
+        "xw_type"
+      ]
+    },
+    {
+      "file": "pavement_markings_inferred.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/pavement_markings_inferred.pmtiles",
+      "source_layer": "pavement_markings_inferred",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "features": 71837,
+      "bytes": 8335669,
+      "sha256": "7850ba32e09253214f93ee0b272b9d5672e068a6f17905616d25dfee83a1c973",
+      "kinds": {
+        "limit_line": 39791,
+        "lane_line": 30923,
+        "double_yellow": 1123
+      },
+      "basis_breakdown": {
+        "estimated": 71837
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "int_id",
+        "jurisdiction",
+        "kind",
+        "leg_id",
+        "line_w",
+        "pattern",
+        "ref_source",
+        "src",
+        "style_role",
+        "verification",
+        "width_in"
+      ]
+    },
+    {
+      "file": "cad_annotations_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/cad_annotations_la.pmtiles",
+      "source_layer": "cad_annotations",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 190926,
+      "bytes": 10260688,
+      "sha256": "c46a3b7bacb6a73c9fa2a6fffd37abfc8cf5a1edea2a066311b85ab9ec9e7a6c",
+      "kinds": {
+        "curb_dim": 95465,
+        "curb_dim_lbl": 95461
+      },
+      "basis_breakdown": {
+        "agency_record": 190926
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "kind",
+        "label",
+        "ref_source",
+        "src",
+        "verification",
+        "w"
+      ]
+    },
+    {
+      "file": "intersection_qa.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/intersection_qa.pmtiles",
+      "source_layer": "intersection_qa",
+      "minzoom": 12,
+      "maxzoom": 16,
+      "features": 43488,
+      "bytes": 6568616,
+      "sha256": "2c0a414aac12f040521908f4ea2b347dc2a7bfdf4ee72583a1a3235abf3a9d88",
+      "kinds": {
+        "feature": 43488
+      },
+      "basis_breakdown": {
+        "aerial": 43488
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "clean",
+        "control",
+        "debug",
+        "flag_count",
+        "flags",
+        "image_read",
+        "img_date",
+        "int_id",
+        "jurisdiction",
+        "lanes_in",
+        "lanes_out",
+        "legends_read",
+        "legs",
+        "src",
+        "verification"
+      ]
+    },
+    {
+      "file": "bus_lane_routes.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/bus_lane_routes.pmtiles",
+      "source_layer": "bus_lane_routes",
+      "minzoom": 12,
+      "maxzoom": 16,
+      "features": 678,
+      "bytes": 155336,
+      "sha256": "ab2aa88066aa25ae068062099fb47168879fe32679e25f1c6d10d7a7f7acd77f",
+      "kinds": {
+        "bus_lane": 678
+      },
+      "basis_breakdown": {
+        "agency_record": 678
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "debug",
+        "hours",
+        "img_date",
+        "jurisdiction",
+        "kind",
+        "label",
+        "ref_source",
+        "src",
+        "street",
+        "verification"
+      ]
+    },
+    {
+      "file": "bikeway_routes.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/bikeway_routes.pmtiles",
+      "source_layer": "bikeway_routes",
+      "minzoom": 12,
+      "maxzoom": 16,
+      "features": 11497,
+      "bytes": 1947104,
+      "sha256": "7350b86c64623f44cd351e8241b772b3d70c387b84ece7c27f41f85407df4433",
+      "kinds": {
+        "bikeway": 11497
+      },
+      "basis_breakdown": {
+        "agency_record": 11497
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "bike_class",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "kind",
+        "label",
+        "ref_source",
+        "src",
+        "street",
+        "verification"
+      ]
+    },
+    {
+      "file": "red_curbs_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/red_curbs_la.pmtiles",
+      "source_layer": "red_curb",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 280685,
+      "bytes": 11913791,
+      "sha256": "0783881f9d7a4554b868c5e0c65c6db13a33058e7acd22fd09a0a6f4eff90028",
+      "kinds": {
+        "red_curb_cited": 223308,
+        "red_curb_hydrant": 48444,
+        "red_curb_bus": 8933
+      },
+      "basis_breakdown": {
+        "agency_record": 280685
+      },
+      "attributes": [
+        "addr",
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "kind",
+        "label",
+        "len_ft",
+        "src",
+        "verification"
+      ]
+    },
+    {
+      "file": "red_curbs_inferred_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/red_curbs_inferred_la.pmtiles",
+      "source_layer": "red_curb_inferred",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 61845,
+      "bytes": 4081149,
+      "sha256": "23865a51b614199acb6d11f418e043b27c5cb3e311f410b8f42c21c1544b3079",
+      "kinds": {
+        "red_curb_hydrant": 54230,
+        "red_curb_bus": 7615
+      },
+      "basis_breakdown": {
+        "estimated": 61845
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "kind",
+        "label",
+        "len_ft",
+        "ref_source",
+        "src",
+        "style_role",
+        "verification"
+      ]
+    },
+    {
+      "file": "citywide_physical_assets.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/citywide_physical_assets.pmtiles",
+      "source_layer": "physical_assets",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "features": 857502,
+      "bytes": 38913331,
+      "sha256": "2e645b930605f46c42fdb90ef2f6b583b043cb62c29ae8ede943f68265f78f5c",
+      "kinds": {
+        "streetlight": 211094,
+        "sewer_manhole": 157684,
+        "utility_pole": 144567,
+        "mutcd_sign": 100364,
+        "catch_basin": 67310,
+        "fire_hydrant": 59700,
+        "storm_manhole": 55916,
+        "traffic_signal_head": 17452,
+        "bus_bench": 9795,
+        "bus_stop": 9099,
+        "parking_meter": 8657,
+        "pedestrian_signal_equipment": 7805,
+        "traffic_signal_cabinet": 5446,
+        "railroad_crossing": 912,
+        "pavement_marking": 624,
+        "crossing_guard": 431,
+        "ev_charger": 412,
+        "bike_share": 127,
+        "transit_station": 107
+      },
+      "basis_breakdown": {
+        "agency_record": 665122,
+        "aerial": 774,
+        "street_view": 190936,
+        "estimated": 670
+      },
+      "attributes": [
+        "agency",
+        "asset",
+        "asset_type",
+        "base",
+        "basis",
+        "block",
+        "code",
+        "codes",
+        "debug",
+        "faces",
+        "facing",
+        "facing_basis",
+        "fed_id",
+        "img_date",
+        "jurisdiction",
+        "label",
+        "label_at",
+        "label_dx_ft",
+        "label_dy_ft",
+        "mutcd",
+        "name",
+        "obs_heads",
+        "ref",
+        "ref_source",
+        "rot",
+        "scale",
+        "side",
+        "snapped",
+        "src",
+        "src_also",
+        "stop_id",
+        "v",
+        "verification",
+        "zoned"
+      ]
+    },
+    {
+      "file": "sign_posts_unread.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/sign_posts_unread.pmtiles",
+      "source_layer": "sign_posts_unread",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "features": 159044,
+      "bytes": 7519485,
+      "sha256": "b9b9a1429c3dea6960cf37a8031c71997ad4c618c065633730aebbad38aa7a6d",
+      "kinds": {
+        "mutcd_sign": 159029,
+        "signpost": 15
+      },
+      "basis_breakdown": {
+        "agency_record": 4151,
+        "aerial": 186,
+        "street_view": 154707
+      },
+      "attributes": [
+        "asset",
+        "asset_type",
+        "base",
+        "basis",
+        "block",
+        "code",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "label",
+        "mutcd",
+        "ref_source",
+        "review_reason",
+        "rot",
+        "scale",
+        "snapped",
+        "src",
+        "v",
+        "verification",
+        "zoned"
+      ]
+    },
+    {
+      "file": "parking_restrictions_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/parking_restrictions_la.pmtiles",
+      "source_layer": "parking_restrictions",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 45100,
+      "bytes": 2792891,
+      "sha256": "78deb3345161067976bf81efbc9c2a3da23c642311bcc737d38a7848287f22ad",
+      "kinds": {
+        "lbl_sweep": 26040,
+        "meter": 8139,
+        "lbl_meter": 4910,
+        "lbl_ppd": 3356,
+        "tans": 1557,
+        "lbl_tans": 985,
+        "lbl_reg": 113
+      },
+      "basis_breakdown": {
+        "agency_record": 45049,
+        "aerial": 51
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "blockface",
+        "debug",
+        "desc",
+        "img_date",
+        "jurisdiction",
+        "kind",
+        "label",
+        "len_ft",
+        "limit",
+        "policy",
+        "ppd",
+        "rate",
+        "ref_source",
+        "spaces",
+        "src",
+        "street",
+        "sweep",
+        "verification"
+      ]
+    },
+    {
+      "file": "street_trees_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/street_trees_la.pmtiles",
+      "source_layer": "street_trees",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 638372,
+      "bytes": 25345262,
+      "sha256": "8715f2f4ce6876ff0889543ff131a41330cbfce6e10c6e3b65bce226bf2b5d98",
+      "kinds": {
+        "street_tree": 629835,
+        "park_tree": 8537
+      },
+      "basis_breakdown": {
+        "agency_record": 638199,
+        "aerial": 173
+      },
+      "attributes": [
+        "asset",
+        "asset_type",
+        "base",
+        "basis",
+        "block",
+        "bot",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "rot",
+        "scale",
+        "sp",
+        "src",
+        "tid",
+        "verification"
+      ]
+    },
+    {
+      "file": "parcels_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/parcels_la.pmtiles",
+      "source_layer": "parcels_la",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 822770,
+      "bytes": 72823516,
+      "sha256": "e32c4827bd1e874199c0f969af78fa6e0ec1b8b03e1d73f8296e02402747b03d",
+      "kinds": {
+        "feature": 822770
+      },
+      "basis_breakdown": {
+        "agency_record": 822770
+      },
+      "attributes": [
+        "ain",
+        "area_sf",
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "lu",
+        "pin",
+        "src",
+        "use_desc",
+        "verification"
+      ]
+    },
+    {
+      "file": "parcel_labels_la.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/parcel_labels_la.pmtiles",
+      "source_layer": "parcel_labels_la",
+      "minzoom": 15,
+      "maxzoom": 16,
+      "features": 661538,
+      "bytes": 16809203,
+      "sha256": "499a852af4dd2534c6321aaebe625a806bbcc10ed720e6badfc1d6aa64faa9ef",
+      "kinds": {
+        "feature": 661538
+      },
+      "basis_breakdown": {
+        "agency_record": 661538
+      },
+      "attributes": [
+        "area_sf",
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "label",
+        "lu",
+        "src",
+        "verification"
+      ]
+    },
+    {
+      "file": "street_name_labels.pmtiles",
+      "url": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08-la-r1/street_name_labels.pmtiles",
+      "source_layer": "street_name_labels",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "features": 81532,
+      "bytes": 6696359,
+      "sha256": "f7bc5122b87ac09dd7a472a30b22ada0d63edb48f9c31f0f3cb50405b2205452",
+      "kinds": {
+        "feature": 81532
+      },
+      "basis_breakdown": {
+        "agency_record": 81532
+      },
+      "attributes": [
+        "asset",
+        "basis",
+        "debug",
+        "img_date",
+        "jurisdiction",
+        "name",
+        "road_class",
+        "rot",
+        "side",
+        "src",
+        "verification"
+      ]
+    }
+  ]
+}

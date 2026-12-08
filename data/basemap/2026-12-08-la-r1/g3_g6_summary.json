@@ -1,0 +1,30 @@
+{
+  "g3_driveways": {
+    "aprons_kept": 402232,
+    "sides_kept": 402233,
+    "drop_overlap_or_touch": 40266,
+    "drop_return_xw_ramp": 47844,
+    "pmtiles": {
+      "file": "driveways_90deg.pmtiles",
+      "layer": "driveways_90deg",
+      "bytes": 34384992,
+      "sha256": "9f6ecb9e3655205f4c3a7ce0a23023881f9cf8b10483ce4aa2a3f5b847b5362c",
+      "gitBlobSha": "59aacf3a956a3fa5c70ac1b128606ad352379c2d",
+      "minzoom": 15,
+      "maxzoom": 16
+    }
+  },
+  "g6_street_name_labels": {
+    "labels_emitted": 81532,
+    "skipped_tight": 1655,
+    "pmtiles": {
+      "file": "street_name_labels.pmtiles",
+      "layer": "street_name_labels",
+      "bytes": 6696359,
+      "sha256": "f7bc5122b87ac09dd7a472a30b22ada0d63edb48f9c31f0f3cb50405b2205452",
+      "gitBlobSha": "5659f974d7383de5a1d318444652beb44b08f277",
+      "minzoom": 14,
+      "maxzoom": 16
+    }
+  }
+}
