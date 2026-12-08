@@ -1,0 +1,123 @@
+{
+  "schema": "sds.basemap-release.v1",
+  "edition": "2026-12-08",
+  "generated_at": "2026-12-08T00:42:58Z",
+  "baseUrl": "https://streetdesignstudio.github.io/streetdesign-map-data/data/basemap/2026-12-08",
+  "jurisdictions_included": [
+    "burbank",
+    "pasadena"
+  ],
+  "imagery": {
+    "primary": "LARIAC6_2020_Winter_WebMercator_RGB",
+    "primary_date": "2020-02",
+    "landcover_prior": "LARIAC7_LANDCOVER_2023_FOUR_INCH",
+    "landcover_prior_date": "2023-02",
+    "street_level": "Mapillary Graph API v4 (CC BY-SA)",
+    "google_imagery_used": false
+  },
+  "total_pmtiles_bytes": 31383064,
+  "archives": {
+    "curb_recon": {
+      "file": "curb_recon.pmtiles",
+      "layer": "curb_recon",
+      "features": 29484,
+      "bytes": 20385024,
+      "sha256": "78d8771f9dc102d2658b737e79ad8b81f70abc2a701e8bb4144ec004a78e606e",
+      "gitBlobSha": "988f84b3daa7cc5d466375773edd790924c0e618",
+      "minzoom": 12,
+      "maxzoom": 16,
+      "bounds": [
+        -118.370463,
+        34.117268,
+        -118.066051,
+        34.233983
+      ]
+    },
+    "markings_recon": {
+      "file": "markings_recon.pmtiles",
+      "layer": "markings_recon",
+      "features": 13900,
+      "bytes": 2823343,
+      "sha256": "6ba64d0820d0189d7f45078b5ba1b24562c81de3ebc99d1d6aa60edf3c27d967",
+      "gitBlobSha": "28ec30dd7281aaf7e90ecfb17e14ae2b20a31a44",
+      "minzoom": 13,
+      "maxzoom": 16,
+      "bounds": [
+        -118.370502,
+        34.117264,
+        -118.066054,
+        34.236519
+      ]
+    },
+    "driveways_recon": {
+      "file": "driveways_recon.pmtiles",
+      "layer": "driveways_recon",
+      "features": 20975,
+      "bytes": 1738154,
+      "sha256": "51b863cee5cf70f21928eb8e3d0dc0182644db182cf66457b2d5f2d31997d48e",
+      "gitBlobSha": "9278f26883252810c5639cd380f516b5e98aad71",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "bounds": [
+        -118.370444,
+        34.117555,
+        -118.066032,
+        34.22144
+      ]
+    },
+    "curb_ramps_recon": {
+      "file": "curb_ramps_recon.pmtiles",
+      "layer": "curb_ramps_recon",
+      "features": 8890,
+      "bytes": 1601270,
+      "sha256": "6fc128c7030f35b67a0fe8379947b1de51a6b8998b493f84306343cf01330e24",
+      "gitBlobSha": "9e0bac4331f307e77b82b1644ede8f8bb606a85d",
+      "minzoom": 14,
+      "maxzoom": 16,
+      "bounds": [
+        -118.370188,
+        34.11779,
+        -118.066167,
+        34.221389
+      ]
+    },
+    "sidewalks_recon": {
+      "file": "sidewalks_recon.pmtiles",
+      "layer": "sidewalks_recon",
+      "features": 15864,
+      "bytes": 2048970,
+      "sha256": "0df0193bff7594208710ee79591be97a49b0d770d57897ba87eebc09e961ef90",
+      "gitBlobSha": "df9eae3a73a3dfe1fc1400a0c6024a95061798d4",
+      "minzoom": 13,
+      "maxzoom": 16,
+      "bounds": [
+        -118.370476,
+        34.117289,
+        -118.066037,
+        34.235189
+      ]
+    },
+    "coverage_recon": {
+      "file": "coverage_recon.pmtiles",
+      "layer": "coverage_recon",
+      "features": 6861,
+      "bytes": 2786303,
+      "sha256": "78d4ba6baa7e2040008b0fd6f7a15d73cef905988e5df9316afd00f9941e0b1b",
+      "gitBlobSha": "95966bb515f2ae3e5d45882d9f26103cf0de20e3",
+      "minzoom": 12,
+      "maxzoom": 16,
+      "bounds": [
+        -118.370508,
+        34.117217,
+        -118.066103,
+        34.236583
+      ]
+    }
+  },
+  "reports": {
+    "coverage_json": "coverage_report.json",
+    "coverage_md": "coverage_report.md",
+    "qc_json": "qc_report.json",
+    "benchmark_json": "benchmark_report.json"
+  }
+}
